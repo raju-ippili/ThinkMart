@@ -1,0 +1,85 @@
+.form-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    margin: 0 auto;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/016/219/165/small_2x/gradient-color-polygon-background-is-good-for-websites-banners-homepages-desktops-wallpapers-etc-vector.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.form-container>Form{
+    border: 4px solid rgba(243, 244, 241, 0.998);
+    padding: 30px 50px;
+    border-radius: 20px 60px;
+    background-color: rgba(0, 0, 0, 0.5);
+    box-shadow: 6px 6px 6px rgba(230, 225, 225, 0.8);
+}
+
+#link{
+    color: rgb(255, 174, 0);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.form-container Label{
+    color: rgb(206, 235, 102);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.form-container Label::after{
+    content: "*";
+    color: rgb(255, 174, 0);
+}
+
+.form-container h1{
+    color: rgb(176, 177, 170);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
+}
+.form-container h1::first-letter{
+    color: rgb(255, 174, 0);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 40px;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
+}
+.email::after{
+    content: "👤";
+    color: rgb(255, 174, 0);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 40px;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
+}
+.password{
+    display: flex;
+    flex-direction: row;
+}
+.bi{
+    display: flex;
+    position: absolute;
+    top: 45px;
+    right: 7px;
+    width: 20px;
+    height: 20px;
+}
+/* #icon{
+    position:relative;
+    bottom: 30px;
+    left: 5px;
+    color: rgb(255, 174, 0);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 40px;
+    text-shadow: 6px 6px 6px rgba(0, 0, 0, 0.5);
+} */
